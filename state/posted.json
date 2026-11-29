@@ -1,5 +1,5 @@
 {
- "cycle_index": 124,
+ "cycle_index": 125,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -271,6 +271,11 @@
    "title": "Amazon、「Fire」に代わる新タブレット「Amazon Alexa Tablet」発表　「Amazonキッズタブレット」は日本でも発売へ",
    "url": "https://www.itmedia.co.jp/news/article/2610/09/2000002155/"
   },
+  "f41be86037909918": {
+   "at": "2026-11-29T02:45:45.957718+00:00",
+   "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html"
+  },
   "f63dd7a7506c8901": {
    "at": "2026-11-04T01:48:55.601097+00:00",
    "title": "PR： 【Q&Aで解説】Windows Server 2016のEOSに「Azure Arc」で備えるアプローチとは？",
@@ -280,11 +285,6 @@
    "at": "2026-11-18T03:16:36.226187+00:00",
    "title": "［速報］マイクロソフト、コーディング用AIモデルとして高性能かつ低価格「MAI Code 2」「MAI Code 2 Flash」発表",
    "url": "https://www.publickey1.jp/blog/26/aimai_code_2mai_code_2_flash.html"
-  },
-  "fbe1178c4a1d4f11": {
-   "at": "2026-09-30T00:57:56.057562+00:00",
-   "title": "免許証画像など約160万件漏えい　タイムズカー、対象者に連絡開始",
-   "url": "https://www.itmedia.co.jp/news/article/2609/30/2000001872/"
   },
   "fd26cad6ec227fd1": {
    "at": "2026-11-05T01:56:55.933045+00:00",
