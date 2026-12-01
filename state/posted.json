@@ -1,5 +1,5 @@
 {
- "cycle_index": 126,
+ "cycle_index": 127,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -30,6 +30,11 @@
    "at": "2026-11-13T02:20:09.439466+00:00",
    "title": "GitHub availability report: October 2026",
    "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/"
+  },
+  "13a20af8fc023c95": {
+   "at": "2026-12-01T10:20:36.648467+00:00",
+   "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+   "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html"
   },
   "1e13c244fc98598d": {
    "at": "2026-10-06T02:01:28.587449+00:00",
@@ -75,11 +80,6 @@
    "at": "2026-11-10T03:56:29.476889+00:00",
    "title": "Instagram、年齢を偽った10代もAIで検出　日本でも保護機能の適用を開始",
    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003056/"
-  },
-  "38c070d1e835460c": {
-   "at": "2026-10-02T01:14:32.688741+00:00",
-   "title": "「Kindle」シリーズ4モデルを刷新　全モデルで画面の段差なくしフラットに　2万9980円から",
-   "url": "https://www.itmedia.co.jp/news/article/2610/02/2000001949/"
   },
   "3c62dd98d03f8017": {
    "at": "2026-10-24T23:55:51.427839+00:00",
