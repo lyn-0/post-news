@@ -1,5 +1,5 @@
 {
- "cycle_index": 131,
+ "cycle_index": 132,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -56,6 +56,11 @@
    "title": "AnthropicのAI、未解決殺人事件で警察に虚偽の情報提供　米政権は「通知と是正は義務」と警告",
    "url": "https://www.itmedia.co.jp/news/article/2610/12/2000002192/"
   },
+  "2a46e6db1011d889": {
+   "at": "2026-12-06T02:55:33.496669+00:00",
+   "title": "最近、コードを真面目に読まなくなった",
+   "url": "https://zenn.dev/hiromoo/articles/reading-less-preparing-more"
+  },
   "2a8cb83dd3bd654e": {
    "at": "2026-10-13T02:48:27.332465+00:00",
    "title": "日本旅行系が「1日20～30台」のPCキッティングを省力化　担当者“ほぼ半減”でも回せた方法とは？",
@@ -95,11 +100,6 @@
    "at": "2026-10-11T00:37:57.789013+00:00",
    "title": "技術ブログはゆるやかに衰退している",
    "url": "https://zenn.dev/northward/articles/decline-of-tech-blogs"
-  },
-  "52fe66b7cdfe23c2": {
-   "at": "2026-10-07T01:11:05.796605+00:00",
-   "title": "OpenAI DevDay 2026 発表まとめ",
-   "url": "https://zenn.dev/schroneko/articles/openai-devday-2026"
   },
   "5550af9d96a9d675": {
    "at": "2026-11-02T01:11:09.183100+00:00",
