@@ -1,5 +1,5 @@
 {
- "cycle_index": 135,
+ "cycle_index": 136,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -96,15 +96,15 @@
    "title": "Chromeで「HTTPサイトにつなぐと警告」が標準に――Googleが設定変更",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/24/news004.html"
   },
+  "4b258ff2e22527cd": {
+   "at": "2026-12-10T10:07:05.098783+00:00",
+   "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+   "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d"
+  },
   "50dca5b6dff4ce06": {
    "at": "2026-10-20T00:52:46.157789+00:00",
    "title": "「My SoftBank」サイト停止中　不正アクセスの試み検知　「My Y!mobile」も",
    "url": "https://www.itmedia.co.jp/news/article/2610/20/2000002410/"
-  },
-  "51a2592f5f6249e0": {
-   "at": "2026-10-11T00:37:57.789013+00:00",
-   "title": "技術ブログはゆるやかに衰退している",
-   "url": "https://zenn.dev/northward/articles/decline-of-tech-blogs"
   },
   "5550af9d96a9d675": {
    "at": "2026-11-02T01:11:09.183100+00:00",
