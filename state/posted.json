@@ -1,5 +1,5 @@
 {
- "cycle_index": 139,
+ "cycle_index": 140,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -20,11 +20,6 @@
    "at": "2026-10-25T23:43:20.983705+00:00",
    "title": "Pythonを起動するだけで認証情報が盗まれる　LiteLLMに混入した悪性コードの正体",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/26/news025.html"
-  },
-  "0c5fee1bbf7cb6b2": {
-   "at": "2026-10-15T00:14:48.668683+00:00",
-   "title": "本当に「判断」していますか？",
-   "url": "https://zenn.dev/dyoshikawa/articles/do-you-desicion"
   },
   "126f79483dcc4f2b": {
    "at": "2026-11-13T02:20:09.439466+00:00",
@@ -240,6 +235,11 @@
    "at": "2026-10-30T01:30:10.645689+00:00",
    "title": "アイリスオーヤマの通販サイトに不正アクセス　情報漏えいは「調査中」",
    "url": "https://www.itmedia.co.jp/news/article/2610/30/2000002737/"
+  },
+  "dcd441b4ec8ca231": {
+   "at": "2026-12-14T09:48:10.419643+00:00",
+   "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+   "url": "https://zenn.dev/microcms/articles/b46c5028f73452"
   },
   "deb2dc2b0452d6fa": {
    "at": "2026-10-22T00:21:59.348260+00:00",
