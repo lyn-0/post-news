@@ -1,5 +1,5 @@
 {
- "cycle_index": 140,
+ "cycle_index": 141,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -20,6 +20,11 @@
    "at": "2026-10-25T23:43:20.983705+00:00",
    "title": "Pythonを起動するだけで認証情報が盗まれる　LiteLLMに混入した悪性コードの正体",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/26/news025.html"
+  },
+  "0ab829fddf79afba": {
+   "at": "2026-12-15T15:54:10.353365+00:00",
+   "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+   "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html"
   },
   "126f79483dcc4f2b": {
    "at": "2026-11-13T02:20:09.439466+00:00",
@@ -145,11 +150,6 @@
    "at": "2026-11-22T01:52:01.539653+00:00",
    "title": "Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張　Leanコミュニティが「正しい」と認定",
    "url": "https://www.itmedia.co.jp/news/article/2611/22/2000003388/"
-  },
-  "804e286aab819293": {
-   "at": "2026-10-16T00:01:20.232548+00:00",
-   "title": "日本企業の7割は脆弱性管理が不十分？　相次ぐ不正アクセスにガートナーが緊急提言",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/16/news019.html"
   },
   "80c508e366c6fb4c": {
    "at": "2026-11-21T02:57:24.372487+00:00",
