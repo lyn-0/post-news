@@ -1,5 +1,5 @@
 {
- "cycle_index": 143,
+ "cycle_index": 144,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -20,6 +20,11 @@
    "at": "2026-10-25T23:43:20.983705+00:00",
    "title": "Pythonを起動するだけで認証情報が盗まれる　LiteLLMに混入した悪性コードの正体",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/26/news025.html"
+  },
+  "054e347a214f8c5d": {
+   "at": "2026-12-18T01:09:51.078210+00:00",
+   "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+   "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop"
   },
   "0ab829fddf79afba": {
    "at": "2026-12-15T15:54:10.353365+00:00",
@@ -215,11 +220,6 @@
    "at": "2026-11-01T00:37:17.746702+00:00",
    "title": "AI学習への利用拒否をrobots.txtで一括指定へ　OpenAIやGoogleなどが対応表明",
    "url": "https://www.itmedia.co.jp/news/article/2611/01/2000002776/"
-  },
-  "d3dc8af296e8c18b": {
-   "at": "2026-10-18T23:51:27.083417+00:00",
-   "title": "Cloudflare の CLI を wrangler から cf に移行する",
-   "url": "https://zenn.dev/sora_kumo/articles/cloudflare-to-cf"
   },
   "d3f1eb2966a6caaa": {
    "at": "2026-11-12T02:39:32.427561+00:00",
