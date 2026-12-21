@@ -1,5 +1,5 @@
 {
- "cycle_index": 146,
+ "cycle_index": 147,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -60,6 +60,11 @@
    "at": "2026-12-16T09:41:33.149507+00:00",
    "title": "“システムの都合”を優先した「伝わらない画面」をどう直す？　UI課題を60秒で診断する無料AIツール",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news048.html"
+  },
+  "259eada883044df3": {
+   "at": "2026-12-21T00:52:57.515657+00:00",
+   "title": "「なぜ本番データを開発環境に置く？」　求人サイト運営のエンで個人情報22万件、企業情報が1722社分の情報漏えい",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news018.html"
   },
   "2a46e6db1011d889": {
    "at": "2026-12-06T02:55:33.496669+00:00",
@@ -235,11 +240,6 @@
    "at": "2026-12-14T09:48:10.419643+00:00",
    "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
    "url": "https://zenn.dev/microcms/articles/b46c5028f73452"
-  },
-  "deb2dc2b0452d6fa": {
-   "at": "2026-10-22T00:21:59.348260+00:00",
-   "title": "Google Cloudに「Astra」含むOpenAIのモデルが追加　「主要3社のクローズドモデル使える唯一のハイパースケーラー」に",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2610/22/2000002487/"
   },
   "e2aad8c3ab5c2aee": {
    "at": "2026-11-19T02:54:56.387631+00:00",
