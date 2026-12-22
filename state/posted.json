@@ -1,5 +1,5 @@
 {
- "cycle_index": 147,
+ "cycle_index": 148,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -176,6 +176,11 @@
    "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
    "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/"
   },
+  "a0fc4f397cd3a81b": {
+   "at": "2026-12-22T02:59:07.214970+00:00",
+   "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
+   "url": "https://zenn.dev/progate/articles/progate-browser-os-overview"
+  },
   "a17df675e82f1891": {
    "at": "2026-11-17T04:16:53.590310+00:00",
    "title": "米商務省、中国企業による第三国データセンター経由のAIチップ“遠隔利用”を規制へ",
@@ -295,11 +300,6 @@
    "at": "2026-12-19T00:59:33.886618+00:00",
    "title": "Node.js 26に「致命的」な脆弱性　プロジェクトが異例の即時更新を要求",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news005.html"
-  },
-  "ff12bd2b5ee742d0": {
-   "at": "2026-10-23T00:21:05.228087+00:00",
-   "title": "改めて考える、AIエンジニアリングの今",
-   "url": "https://zenn.dev/r_kaga/articles/2fd185c50cea7c"
   }
  }
 }
