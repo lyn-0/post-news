@@ -1,5 +1,5 @@
 {
- "cycle_index": 149,
+ "cycle_index": 150,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -40,6 +40,11 @@
    "at": "2026-12-01T10:20:36.648467+00:00",
    "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
    "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html"
+  },
+  "159f1df5711eb349": {
+   "at": "2026-12-24T02:10:14.520757+00:00",
+   "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/"
   },
   "1c3c94f5a40a2bcd": {
    "at": "2026-12-03T21:17:32.229058+00:00",
@@ -95,11 +100,6 @@
    "at": "2026-12-23T01:55:51.683065+00:00",
    "title": "三菱UFJ銀行が“FAT PC回帰”　「起動が遅い」「操作が重い」VDIからどう安全に脱却した？",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news033.html"
-  },
-  "3c62dd98d03f8017": {
-   "at": "2026-10-24T23:55:51.427839+00:00",
-   "title": "“コピー”をやめて工数削減――「データのサイロ化」を解消した2社の選択と、消えない“Excelの呪縛”",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/25/news001.html"
   },
   "426e24598fb86d3a": {
    "at": "2026-12-12T11:40:11.071648+00:00",
