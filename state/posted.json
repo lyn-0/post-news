@@ -1,5 +1,5 @@
 {
- "cycle_index": 150,
+ "cycle_index": 151,
  "posted": {
   "03ba69f8abc7803d": {
    "at": "2026-11-16T01:32:07.778794+00:00",
@@ -15,11 +15,6 @@
    "at": "2026-11-24T05:42:59.458992+00:00",
    "title": "「ノーコード」の次は何か？　AIを組み込むkintoneの“新しい呼び名”を考える",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/24/news045.html"
-  },
-  "04bb8f151831266a": {
-   "at": "2026-10-25T23:43:20.983705+00:00",
-   "title": "Pythonを起動するだけで認証情報が盗まれる　LiteLLMに混入した悪性コードの正体",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/26/news025.html"
   },
   "054e347a214f8c5d": {
    "at": "2026-12-18T01:09:51.078210+00:00",
@@ -125,6 +120,11 @@
    "at": "2026-12-08T07:22:56.374126+00:00",
    "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/"
+  },
+  "6a5981f857c68d33": {
+   "at": "2026-12-25T02:04:08.537235+00:00",
+   "title": "老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/"
   },
   "6ccd3fdae5fcb6c7": {
    "at": "2026-12-20T00:21:27.544907+00:00",
